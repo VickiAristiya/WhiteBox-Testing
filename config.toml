@@ -1,0 +1,7 @@
+[cosmic-ray]
+module-path = "app.py"
+test-command = "pytest"
+timeout = 10
+
+[cosmic-ray.distributor]
+name = "local"
